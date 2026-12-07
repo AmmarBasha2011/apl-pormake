@@ -2,7 +2,7 @@
   "name": "pormake",
   "package": "pormake",
   "version": "1.0.0",
-  "title": "مكتبة pormake — مكتبة pormake للغة APL للغة APL",
+  "title": "مكتبة pormake للغة APL",
   "description": "مكتبة pormake للغة APL. كلمات عربية للغة APL تلف حزمة pormake.",
   "entry": "pormake_funcs.py",
   "license": "PSF-2.0",
