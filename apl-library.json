@@ -1,20 +1,20 @@
 {
-  "name": "pormake",
-  "package": "pormake",
-  "version": "1.0.0",
-  "title": "مكتبة pormake للغة APL",
-  "description": "مكتبة pormake للغة APL. كلمات عربية للغة APL تلف حزمة pormake.",
-  "entry": "pormake_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pormake"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pormake"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pormake"
+ "name": "pormake",
+ "package": "pormake",
+ "version": "1.0.0",
+ "title": "مكتبة pormake للغة APL",
+ "description": "بناء المواد المسامية من وحداتها بأسماء عربية: القواعد والبنّاؤون وقاعدة البيانات.",
+ "entry": "pormake_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pormake"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pormake"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pormake"
 }
